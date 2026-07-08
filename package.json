@@ -1,0 +1,24 @@
+{
+  "name": "talker",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "chat": "tsx src/main.ts",
+    "demo": "tsx src/scripts/demo.ts",
+    "eval:personas": "tsx src/scripts/multiPersonaEval.ts",
+    "setup:key": "tsx src/scripts/setupKey.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "openai": "^4.77.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
